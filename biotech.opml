@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>US Biopharma</title>
+  </head>
+  <body>
+    <outline text="Company releases">
+      <outline type="rss" text="GlobeNewswire Biotechnology" xmlUrl="https://www.globenewswire.com/RssFeed/industry/4573-Biotechnology/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Biotechnology" />
+      <outline type="rss" text="GlobeNewswire Pharmaceuticals" xmlUrl="https://www.globenewswire.com/RssFeed/industry/4577-Pharmaceuticals/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Pharmaceuticals" />
+      <outline type="rss" text="Business Wire Health: Pharmaceutical News" xmlUrl="https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeGFNWWg==" />
+      <outline type="rss" text="Business Wire Health: Biotechnology News" xmlUrl="https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeGFNXXQ==" />
+      <outline type="rss" text="PR Newswire Biotechnology" xmlUrl="https://www.prnewswire.com/rss/health-latest-news/biotechnology-list.rss" />
+      <outline type="rss" text="PR Newswire Pharmaceuticals" xmlUrl="https://www.prnewswire.com/rss/health-latest-news/pharmaceuticals-list.rss" />
+    </outline>
+    <outline text="Trading">
+      <outline type="rss" text="Nasdaq Trader Halts" xmlUrl="https://www.nasdaqtrader.com/rss.aspx?feed=tradehalts" />
+    </outline>
+    <outline text="FDA">
+      </outline>
+    <outline text="Industry news">
+      </outline>
+  </body>
+</opml>
